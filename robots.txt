@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bro-code-ktm.github.io/BroCode/sitemap.xml

@@ -32,22 +32,21 @@ var PRODUCTS=[
 {"code": 18, "name": "Chelsea boots", "section": "Women", "type": "Shoes", "size": "38", "price": 8000, "old": 0, "status": "", "img": "brocode-18.jpg"},
 {"code": 19, "name": "Utility jacket", "section": "Men", "type": "Jackets", "size": "L", "price": 6000, "old": 0, "status": "", "img": "brocode-19.jpg"},
 {"code": 20, "name": "Pattern shirt jacket", "section": "Unisex", "type": "Jackets", "size": "M", "price": 5000, "old": 0, "status": "", "img": "brocode-20.jpg"},
-/* Codes 21-35: hidden (archived) until size and price are filled in. Then set status to "" to show. */
-{"code": 21, "name": "Floral zip hoodie", "section": "Women", "type": "Hoodies", "size": "?", "price": 0, "old": 0, "status": "archived", "img": "brocode-21.jpg"},
-{"code": 22, "name": "Colorblock cargo pants", "section": "Unisex", "type": "Trousers", "size": "?", "price": 0, "old": 0, "status": "archived", "img": "brocode-22.jpg"},
-{"code": 23, "name": "White frayed-waist jeans", "section": "Women", "type": "Jeans", "size": "?", "price": 0, "old": 0, "status": "archived", "img": "brocode-23.jpg"},
-{"code": 24, "name": "Leopard print shirt", "section": "Unisex", "type": "Shirts", "size": "?", "price": 0, "old": 0, "status": "archived", "img": "brocode-24.jpg", "back": "brocode-24-back.jpg"},
-{"code": 25, "name": "Olive chore jacket", "section": "Men", "type": "Jackets", "size": "?", "price": 0, "old": 0, "status": "archived", "img": "brocode-25.jpg", "back": "brocode-25-back.jpg"},
-{"code": 26, "name": "Two-tone work pants", "section": "Men", "type": "Trousers", "size": "?", "price": 0, "old": 0, "status": "archived", "img": "brocode-26.jpg"},
-{"code": 27, "name": "Check wool bomber", "section": "Men", "type": "Jackets", "size": "?", "price": 0, "old": 0, "status": "archived", "img": "brocode-27.jpg"},
-{"code": 28, "name": "Reversible tiger jacket", "section": "Unisex", "type": "Jackets", "size": "?", "price": 0, "old": 0, "status": "archived", "img": "brocode-28.jpg", "back": "brocode-28-back.jpg", "more": ["brocode-28-white.jpg","brocode-28-white-back.jpg"]},
-{"code": 29, "name": "Navy hoodie", "section": "Unisex", "type": "Hoodies", "size": "?", "price": 0, "old": 0, "status": "archived", "img": "brocode-29.jpg"},
-{"code": 30, "name": "Black flight jacket", "section": "Men", "type": "Jackets", "size": "?", "price": 0, "old": 0, "status": "archived", "img": "brocode-30.jpg"},
-{"code": 31, "name": "Leopard fleece jacket", "section": "Unisex", "type": "Jackets", "size": "?", "price": 0, "old": 0, "status": "archived", "img": "brocode-31.jpg"},
-{"code": 32, "name": "Blue pullover windbreaker", "section": "Men", "type": "Jackets", "size": "?", "price": 0, "old": 0, "status": "archived", "img": "brocode-32.jpg"},
-{"code": 33, "name": "Leather panel knit sweater", "section": "Unisex", "type": "Sweaters", "size": "?", "price": 0, "old": 0, "status": "archived", "img": "brocode-33.jpg"},
-{"code": 34, "name": "White zip track jacket", "section": "Unisex", "type": "Jackets", "size": "?", "price": 0, "old": 0, "status": "archived", "img": "brocode-34.jpg"},
-{"code": 35, "name": "Leaf embroidered hoodie", "section": "Unisex", "type": "Hoodies", "size": "?", "price": 0, "old": 0, "status": "archived", "img": "brocode-35.jpg"}
+{"code": 21, "name": "Floral zip hoodie", "section": "Women", "type": "Hoodies", "size": "S", "price": 3000, "old": 0, "status": "", "img": "brocode-21.jpg"},
+{"code": 22, "name": "Colorblock cargo pants", "section": "Unisex", "type": "Trousers", "size": "L", "price": 4000, "old": 0, "status": "", "img": "brocode-22.jpg"},
+{"code": 23, "name": "White frayed-waist jeans", "section": "Women", "type": "Jeans", "size": "M (waist 30)", "price": 3500, "old": 0, "status": "", "img": "brocode-23.jpg"},
+{"code": 24, "name": "Leopard print shirt", "section": "Unisex", "type": "Shirts", "size": "L", "price": 3000, "old": 0, "status": "", "img": "brocode-24.jpg", "back": "brocode-24-back.jpg"},
+{"code": 25, "name": "Olive chore jacket", "section": "Men", "type": "Jackets", "size": "L", "price": 2000, "old": 0, "status": "", "img": "brocode-25.jpg", "back": "brocode-25-back.jpg"},
+{"code": 26, "name": "Two-tone work pants", "section": "Men", "type": "Trousers", "size": "L (waist 33)", "price": 3500, "old": 0, "status": "", "img": "brocode-26.jpg"},
+{"code": 27, "name": "Check wool bomber", "section": "Men", "type": "Jackets", "size": "L", "price": 5000, "old": 0, "status": "soldout", "img": "brocode-27.jpg"},
+{"code": 28, "name": "Reversible tiger jacket", "section": "Unisex", "type": "Jackets", "size": "L", "price": 10000, "old": 0, "status": "", "img": "brocode-28.jpg", "back": "brocode-28-back.jpg", "more": ["brocode-28-white.jpg","brocode-28-white-back.jpg"]},
+{"code": 29, "name": "Navy hoodie", "section": "Unisex", "type": "Hoodies", "size": "L", "price": 3000, "old": 0, "status": "", "img": "brocode-29.jpg"},
+{"code": 30, "name": "Black flight jacket", "section": "Men", "type": "Jackets", "size": "L", "price": 3500, "old": 0, "status": "", "img": "brocode-30.jpg"},
+{"code": 31, "name": "Leopard fleece jacket", "section": "Unisex", "type": "Jackets", "size": "M", "price": 5000, "old": 0, "status": "", "img": "brocode-31.jpg"},
+{"code": 32, "name": "Blue pullover windbreaker", "section": "Men", "type": "Jackets", "size": "L", "price": 3000, "old": 0, "status": "", "img": "brocode-32.jpg"},
+{"code": 33, "name": "Leather panel knit sweater", "section": "Unisex", "type": "Sweaters", "size": "L", "price": 3500, "old": 0, "status": "", "img": "brocode-33.jpg"},
+{"code": 34, "name": "White zip track jacket", "section": "Unisex", "type": "Jackets", "size": "M", "price": 3500, "old": 0, "status": "", "img": "brocode-34.jpg"},
+{"code": 35, "name": "Leaf embroidered hoodie", "section": "Unisex", "type": "Hoodies", "size": "L", "price": 3000, "old": 0, "status": "", "img": "brocode-35.jpg"}
 ];
 /* Customer reviews. Example: {name:"Aayush",stars:5,text:"Perfect fit."}  Empty hides the section. */
 var REVIEWS=[];
