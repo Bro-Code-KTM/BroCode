@@ -3,11 +3,13 @@ var SITE={
   whatsapp:"9779767564243",
   email:"thiprince69@gmail.com",
   instagram:"bro_code_ktm",
-  promo:"",        /* banner text, e.g. "Winter sale: free delivery in Kathmandu." Empty hides it */
+  promo:"Christmas sale: 25% off every piece. Cash on delivery, Kathmandu Valley only.",        /* banner text, e.g. "Winter sale: free delivery in Kathmandu." Empty hides it */
   promoCode:"",    /* e.g. "BRO10". Added to the top banner and to every WhatsApp order message */
+  salePercent:25,  /* percent off every available item. 0 turns the sale off (also empty the promo line above) */
   ga:""            /* Google Analytics ID like "G-XXXXXXX" to see which items get order taps */
 };
 /* status: "" = available, "new", "sale" (also set old = the old price), "soldout", "archived" = hidden.
+   Optional per product: "back":"brocode-21-back.jpg" adds a photo button, "more":["a.jpg","b.jpg"] adds extra photos, "video":"brocode-21.mp4" adds a Video button.
    To add a product, copy a line, give it the next code (21, 22...) and upload its photo with the same file name. */
 var PRODUCTS=[
 {"code": 1, "name": "Embroidered jeans", "section": "Unisex", "type": "Jeans", "size": "32", "price": 3500, "old": 0, "status": "", "img": "brocode-1.jpg"},
@@ -29,7 +31,23 @@ var PRODUCTS=[
 {"code": 17, "name": "Black sneakers", "section": "Unisex", "type": "Shoes", "size": "42", "price": 8000, "old": 0, "status": "", "img": "brocode-17.jpg"},
 {"code": 18, "name": "Chelsea boots", "section": "Women", "type": "Shoes", "size": "38", "price": 8000, "old": 0, "status": "", "img": "brocode-18.jpg"},
 {"code": 19, "name": "Utility jacket", "section": "Men", "type": "Jackets", "size": "L", "price": 6000, "old": 0, "status": "", "img": "brocode-19.jpg"},
-{"code": 20, "name": "Pattern shirt jacket", "section": "Unisex", "type": "Jackets", "size": "M", "price": 5000, "old": 0, "status": "", "img": "brocode-20.jpg"}
+{"code": 20, "name": "Pattern shirt jacket", "section": "Unisex", "type": "Jackets", "size": "M", "price": 5000, "old": 0, "status": "", "img": "brocode-20.jpg"},
+/* Codes 21-35: hidden (archived) until size and price are filled in. Then set status to "" to show. */
+{"code": 21, "name": "Floral zip hoodie", "section": "Women", "type": "Hoodies", "size": "?", "price": 0, "old": 0, "status": "archived", "img": "brocode-21.jpg"},
+{"code": 22, "name": "Colorblock cargo pants", "section": "Unisex", "type": "Trousers", "size": "?", "price": 0, "old": 0, "status": "archived", "img": "brocode-22.jpg"},
+{"code": 23, "name": "White frayed-waist jeans", "section": "Women", "type": "Jeans", "size": "?", "price": 0, "old": 0, "status": "archived", "img": "brocode-23.jpg"},
+{"code": 24, "name": "Leopard print shirt", "section": "Unisex", "type": "Shirts", "size": "?", "price": 0, "old": 0, "status": "archived", "img": "brocode-24.jpg", "back": "brocode-24-back.jpg"},
+{"code": 25, "name": "Olive chore jacket", "section": "Men", "type": "Jackets", "size": "?", "price": 0, "old": 0, "status": "archived", "img": "brocode-25.jpg", "back": "brocode-25-back.jpg"},
+{"code": 26, "name": "Two-tone work pants", "section": "Men", "type": "Trousers", "size": "?", "price": 0, "old": 0, "status": "archived", "img": "brocode-26.jpg"},
+{"code": 27, "name": "Check wool bomber", "section": "Men", "type": "Jackets", "size": "?", "price": 0, "old": 0, "status": "archived", "img": "brocode-27.jpg"},
+{"code": 28, "name": "Reversible tiger jacket", "section": "Unisex", "type": "Jackets", "size": "?", "price": 0, "old": 0, "status": "archived", "img": "brocode-28.jpg", "back": "brocode-28-back.jpg", "more": ["brocode-28-white.jpg","brocode-28-white-back.jpg"]},
+{"code": 29, "name": "Navy hoodie", "section": "Unisex", "type": "Hoodies", "size": "?", "price": 0, "old": 0, "status": "archived", "img": "brocode-29.jpg"},
+{"code": 30, "name": "Black flight jacket", "section": "Men", "type": "Jackets", "size": "?", "price": 0, "old": 0, "status": "archived", "img": "brocode-30.jpg"},
+{"code": 31, "name": "Leopard fleece jacket", "section": "Unisex", "type": "Jackets", "size": "?", "price": 0, "old": 0, "status": "archived", "img": "brocode-31.jpg"},
+{"code": 32, "name": "Blue pullover windbreaker", "section": "Men", "type": "Jackets", "size": "?", "price": 0, "old": 0, "status": "archived", "img": "brocode-32.jpg"},
+{"code": 33, "name": "Leather panel knit sweater", "section": "Unisex", "type": "Sweaters", "size": "?", "price": 0, "old": 0, "status": "archived", "img": "brocode-33.jpg"},
+{"code": 34, "name": "White zip track jacket", "section": "Unisex", "type": "Jackets", "size": "?", "price": 0, "old": 0, "status": "archived", "img": "brocode-34.jpg"},
+{"code": 35, "name": "Leaf embroidered hoodie", "section": "Unisex", "type": "Hoodies", "size": "?", "price": 0, "old": 0, "status": "archived", "img": "brocode-35.jpg"}
 ];
 /* Customer reviews. Example: {name:"Aayush",stars:5,text:"Perfect fit."}  Empty hides the section. */
 var REVIEWS=[];

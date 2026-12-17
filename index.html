@@ -6,6 +6,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>BROCODE – Your only unique code</title>
 <meta name="description" content="BROCODE is a Kathmandu clothing brand. Every piece is one-of-one, with its own code. Order on WhatsApp.">
+<link rel="canonical" href="https://bro-code-ktm.github.io/BroCode/">
+<meta property="og:title" content="BROCODE – Your only unique code">
+<meta property="og:description" content="One-of-one clothing from Bauddha, Kathmandu. Cash on delivery in the Kathmandu Valley. Order on WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bro-code-ktm.github.io/BroCode/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"BROCODE","alternateName":"BROCODE KTM","url":"https://bro-code-ktm.github.io/BroCode/","slogan":"Your only unique code","email":"thiprince69@gmail.com","sameAs":["https://instagram.com/bro_code_ktm"],"address":{"@type":"PostalAddress","addressLocality":"Bauddha, Kathmandu","addressCountry":"NP"}}</script>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#fff;--fg:#000;--mute:#5d5d5d;--line:#000;--card:#f1f1f1;--red:#c8102e;--on-red:#fff}
@@ -49,12 +55,18 @@ h2{font-size:clamp(28px,6vw,44px);margin:0 0 8px}
 .empty{color:var(--mute);padding:30px 0}
 footer{border-top:2px solid var(--line);padding:28px 20px;text-align:center}
 footer a{margin:0 10px;font-weight:600}
+.pic video{width:100%;height:100%;object-fit:cover}
+.flip{position:absolute;bottom:10px;right:10px;background:var(--bg);color:var(--fg);border:2px solid var(--line);padding:4px 10px;font:600 13px Archivo,sans-serif;cursor:pointer}
+.flip.vd{right:auto;left:10px}
+.pol{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.pol div{border:2px solid var(--line);padding:14px}.pol b{display:block;font-family:"Archivo Black",Impact,sans-serif;font-weight:400}
+details{border-bottom:2px solid var(--line);padding:12px 0}summary{font-weight:600;cursor:pointer}
 </style>
 </head>
 <body>
 <div id="promo"></div>
 <div class="dhaka" aria-hidden="true"></div>
-<header><a class="brand" href="#top">BROCODE</a><nav><a href="#shop">Shop</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav></header>
+<header><a class="brand" href="#top">BROCODE</a><nav><a href="#shop">Shop</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav></header>
 <main id="top">
 <div class="hero"><h1>BRO<span>CODE</span></h1><p>Your only unique code. One piece, one code, one you.</p><a class="btn" href="#shop">Shop the drop</a></div>
 <section id="shop">
@@ -64,10 +76,23 @@ footer a{margin:0 10px;font-weight:600}
   <div class="chips" id="type" role="group" aria-label="Filter by type"></div>
   <div class="grid" id="grid" aria-live="polite"></div>
 </section>
+<section id="about"><h2>About BROCODE</h2><p>BROCODE is an online clothing store based in Bauddha, Kathmandu, started by a local entrepreneur. Every piece is one-of-one: one size, one code, one owner. Pick your code, message us, and we bring it to your door.</p></section>
+<section id="policy"><h2>How ordering works</h2><div class="pol">
+<div><b>Payment</b>Cash on delivery only. Pay when your order arrives.</div>
+<div><b>Delivery</b>Kathmandu Valley only. Within 24 hours. Delivery charge NPR 100 to 150 is added to the product price.</div>
+<div><b>No return, no refund</b>Every piece is one-of-one. Please check the code, photos and size before you order.</div>
+<div><b>Christmas sale</b>25% off every piece, already applied to the prices above.</div></div></section>
+<section id="faq"><h2>Questions</h2>
+<details><summary>Is my size available?</summary><p>Each piece exists in one size only, shown on the card. If it shows on the site, it is available.</p></details>
+<details><summary>How long does delivery take?</summary><p>Within 24 hours inside the Kathmandu Valley. We do not deliver outside the Valley right now.</p></details>
+<details><summary>How much is delivery?</summary><p>NPR 100 to 150, added to the product price. The furthest parts of the Valley are NPR 150.</p></details>
+<details><summary>How do I pay?</summary><p>Cash on delivery. Online payment may come later.</p></details>
+<details><summary>Can I return or get a refund?</summary><p>No. All sales are final, so please check before ordering.</p></details>
+<details><summary>Is there a discount?</summary><p>Yes. Christmas sale: 25% off every piece.</p></details></section>
 <section id="reviews" hidden><h2>What customers say</h2><p class="sub" id="avg"></p><div class="revs" id="revs"></div></section>
 <section id="contact"><h2>Order or ask</h2><p class="sub">Message us the code you want. We reply on WhatsApp.</p><a class="btn" id="wa" href="#">Chat on WhatsApp</a></section>
 </main>
-<footer><p><a id="ig" href="#"></a><a id="em" href="#"></a></p><p class="meta">© 2026 BROCODE. Your only unique code.</p></footer>
+<footer><p><a id="ig" href="#"></a><a id="em" href="#"></a></p><p class="meta">Cash on delivery only · Kathmandu Valley only · No returns, no refunds</p><p class="meta">© 2026 BROCODE. Your only unique code.</p></footer>
 <div class="dhaka" aria-hidden="true"></div>
 <script src="products.js"></script>
 <script>
@@ -91,13 +116,16 @@ function draw(){
   var grid=$("grid");grid.innerHTML="";
   if(!list.length){grid.innerHTML='<p class="empty">No pieces here right now. Try another filter.</p>';return}
   list.forEach(function(p){
-    var out=p.status==="soldout",tag=out?"SOLD":p.status==="new"?"NEW":p.status==="sale"?"SALE":"1 of 1";
-    var price="NPR "+p.price.toLocaleString("en-US")+(p.old?"<s>"+p.old.toLocaleString("en-US")+"</s>":"");
-    var msg="Hi BROCODE, I want BROCODE "+p.code+" ("+p.name+", size "+p.size+")."+(SITE.promoCode?" Promo code: "+SITE.promoCode:"");
+    var out=p.status==="soldout",pct=(!out&&SITE.salePercent)||0,tag=out?"SOLD":pct?"-"+pct+"% XMAS":p.status==="new"?"NEW":p.status==="sale"?"SALE":"1 of 1";
+    var now=pct?Math.round(p.price*(100-pct)/100):p.price,was=pct?p.price:p.old;var price="NPR "+now.toLocaleString("en-US")+(was?"<s>"+was.toLocaleString("en-US")+"</s>":"");
+    var msg="Hi BROCODE, I want BROCODE "+p.code+" ("+p.name+", size "+p.size+") for NPR "+now+". Cash on delivery. My name and delivery location in the Kathmandu Valley: "+(SITE.promoCode?" Promo code: "+SITE.promoCode:"");
     var btn=out?'<span class="btn" aria-disabled="true">Sold out</span>':'<a class="btn" data-c="'+p.code+'" href="'+wa(msg)+'">Order on WhatsApp</a>';
     var c=document.createElement("article");c.className="card"+(out?" out":"");
-    c.innerHTML='<div class="pic"><img loading="lazy" src="'+esc(p.img)+'" alt="BROCODE '+p.code+' '+esc(p.name)+'"><span class="tag">'+tag+'</span></div><div class="info"><h3>BROCODE '+p.code+'</h3><span class="meta">'+esc(p.name)+' · '+esc(p.section)+' · Size '+esc(p.size)+'</span><span class="price">'+price+'</span>'+btn+'</div>';
+    c.innerHTML='<div class="pic"><img loading="lazy" src="'+esc(p.img)+'" alt="BROCODE '+p.code+' '+esc(p.name)+'"><span class="tag">'+tag+'</span>'+((p.back||p.more)?'<button class="flip" type="button">Next photo</button>':'')+(p.video?'<button class="flip vd" type="button">Video</button>':'')+'</div><div class="info"><h3>BROCODE '+p.code+'</h3><span class="meta">'+esc(p.name)+' · '+esc(p.section)+' · Size '+esc(p.size)+'</span><span class="price">'+price+'</span>'+btn+'</div>';
     var a=c.querySelector("a.btn");if(a)a.onclick=function(){track(p.code)};
+    var im=c.querySelector("img"),fb=c.querySelector(".flip:not(.vd)"),vb=c.querySelector(".vd");
+    if(fb){var L=[p.img].concat(p.back?[p.back]:[],p.more||[]),k=0;fb.onclick=function(){k=(k+1)%L.length;im.src=L[k];fb.textContent=(k+1)+"/"+L.length}}
+    if(vb)vb.onclick=function(){var v=document.createElement("video");v.src=p.video;v.muted=true;v.loop=true;v.autoplay=true;v.controls=true;v.setAttribute("playsinline","");im.replaceWith(v);vb.remove()};
     grid.appendChild(c)});
 }
 if(REVIEWS.length){$("reviews").hidden=false;var sum=0;
