@@ -46,7 +46,23 @@ var PRODUCTS=[
 {"code": 32, "name": "Blue pullover windbreaker", "section": "Men", "type": "Jackets", "size": "L", "price": 3000, "old": 0, "status": "", "img": "brocode-32.jpg"},
 {"code": 33, "name": "Leather panel knit sweater", "section": "Unisex", "type": "Sweaters", "size": "L", "price": 3500, "old": 0, "status": "", "img": "brocode-33.jpg"},
 {"code": 34, "name": "White zip track jacket", "section": "Unisex", "type": "Jackets", "size": "M", "price": 3500, "old": 0, "status": "", "img": "brocode-34.jpg"},
-{"code": 35, "name": "Leaf embroidered hoodie", "section": "Unisex", "type": "Hoodies", "size": "L", "price": 3000, "old": 0, "status": "", "img": "brocode-35.jpg"}
+{"code": 35, "name": "Leaf embroidered hoodie", "section": "Unisex", "type": "Hoodies", "size": "L", "price": 3000, "old": 0, "status": "", "img": "brocode-35.jpg"},
+{"code": 36, "name": "White ski jacket", "section": "Men", "type": "Jackets", "size": "L", "price": 7000, "old": 0, "status": "", "img": "brocode-36.jpg", "back": "brocode-36-back.jpg"},
+{"code": 37, "name": "White snap-button track pants", "section": "Men", "type": "Trousers", "size": "XL", "price": 7000, "old": 0, "status": "soldout", "img": "brocode-37.jpg"},
+{"code": 38, "name": "White oxford shirt", "section": "Men", "type": "Shirts", "size": "L", "price": 3500, "old": 0, "status": "", "img": "brocode-38.jpg"},
+{"code": 39, "name": "Black hooded parka", "section": "Men", "type": "Jackets", "size": "L", "price": 5000, "old": 0, "status": "", "img": "brocode-39.jpg"},
+{"code": 40, "name": "Beige puffer jacket", "section": "Men", "type": "Jackets", "size": "M", "price": 4000, "old": 0, "status": "soldout", "img": "brocode-40.jpg"},
+{"code": 41, "name": "Red snowflake hoodie", "section": "Unisex", "type": "Hoodies", "size": "S", "price": 2500, "old": 0, "status": "", "img": "brocode-41.jpg"},
+{"code": 42, "name": "Black puffer bomber", "section": "Men", "type": "Jackets", "size": "L", "price": 3000, "old": 0, "status": "", "img": "brocode-42.jpg"},
+{"code": 43, "name": "Sky blue zip hoodie", "section": "Men", "type": "Hoodies", "size": "M", "price": 2500, "old": 0, "status": "", "img": "brocode-43.jpg"},
+{"code": 44, "name": "Lime green hooded jacket", "section": "Women", "type": "Jackets", "size": "S", "price": 2500, "old": 0, "status": "", "img": "brocode-45.jpg"},
+{"code": 45, "name": "White wide-leg jeans", "section": "Men", "type": "Jeans", "size": "30", "price": 3000, "old": 0, "status": "", "img": "brocode-46.jpg", "back": "brocode-46-back.jpg"},
+{"code": 46, "name": "Black logo hoodie", "section": "Men", "type": "Hoodies", "size": "S", "price": 2000, "old": 0, "status": "", "img": "brocode-47.jpg"},
+{"code": 47, "name": "Cream fleece joggers", "section": "Men", "type": "Trousers", "size": "M", "price": 4000, "old": 0, "status": "", "img": "brocode-48.jpg"},
+{"code": 48, "name": "Houndstooth bomber", "section": "Men", "type": "Jackets", "size": "M", "price": 3500, "old": 0, "status": "", "img": "brocode-49.jpg"},
+{"code": 49, "name": "Black barcode hoodie", "section": "Men", "type": "Hoodies", "size": "L", "price": 3300, "old": 0, "status": "", "img": "brocode-50.jpg"},
+{"code": 50, "name": "Black leather biker jacket", "section": "Men", "type": "Jackets", "size": "?", "price": 8000, "old": 9500, "status": "soldout", "img": "brocode-51.jpg", "back": "brocode-51-back.jpg"},
+{"code": 51, "name": "Navy and maroon track jacket", "section": "Men", "type": "Jackets", "size": "L", "price": 3000, "old": 0, "status": "", "img": "brocode-52.jpg"}
 ];
 /* Customer reviews. Example: {name:"Aayush",stars:5,text:"Perfect fit."}  Empty hides the section. */
 var REVIEWS=[];
